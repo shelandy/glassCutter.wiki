@@ -8,9 +8,10 @@ Welcome to the glass Cutter wiki!
 # Part and materials
 * lumber
 * 1* glass cuter, [e.g.,](https://goo.gl/photos/AFDjNfzrieWbgimX7) 
-* 2* small wheels, I [recycle them from a broken luggage](https://goo.gl/photos/1TdcW1VUwiMDGip8A)  
+* 4* small wheels, I [recycle them from a broken luggage](https://goo.gl/photos/1TdcW1VUwiMDGip8A)  
 * 1* solder (a [broken one like this] (https://goo.gl/photos/gDpVoFiMJo55AaA67) will work
 * 2* cramp
+* 1 set of a long blot and a nut (to attach the cutter hold to base)
 
 # Board dimension
 * bottom:   14" * 6" (L/W)
